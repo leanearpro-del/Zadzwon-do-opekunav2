@@ -1,0 +1,9 @@
+<div class="generator">
+  <h2 class="small">Generator linku (zapisz powstały URL na tag)</h2>
+  <label>Imię / opis <input id="name" placeholder="np. Jan Kowalski"></label>
+  <label>Numer telefonu opiekuna <input id="phone" placeholder="+48..."></label>
+  <label>Dodatkowe informacje <textarea id="note" rows="3" placeholder="Alergie, choroby, leki..."></textarea></label>
+  <button id="build">Generuj link</button>
+  <p class="small" id="built"></p>
+  <p class="small">Możesz też zapisać bezpośrednio tel:+ numer na tag, wtedy telefon zapyta o dzwonienie.</p>
+</div>
